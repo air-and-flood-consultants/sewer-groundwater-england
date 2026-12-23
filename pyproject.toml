@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sewer-groundwater-england"
+version = "0.1.0"
+description = "Which of England's sewer overflows fill with groundwater and which with rain, from the open records of spills, boreholes and rain gauges"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Air & Flood Consultants" }]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "pyproj>=3.6"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2,<3"]
+build = ["requests>=2.31", "geopandas", "shapely", "scipy>=1.11"]
+test = ["pytest", "scipy>=1.11"]
+
+[project.scripts]
+sewer-groundwater = "sewer_groundwater.cli:main"
+sewer-groundwater-mcp = "sewer_groundwater.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sewer_groundwater"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "sewer_groundwater/data"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

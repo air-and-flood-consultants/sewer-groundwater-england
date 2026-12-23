@@ -1,0 +1,284 @@
+{
+ "fitted_on": [
+  "2024-01-01",
+  "2024-10-31"
+ ],
+ "compared_on": [
+  "2024-11-01",
+  "2025-04-30"
+ ],
+ "overflows": 526,
+ "tried": [
+  {
+   "method": "recent_rain",
+   "gap": 0.0,
+   "days_wrong": 17.162,
+   "caught": 0.465,
+   "right_when_said": 0.664,
+   "overlap": 0.376
+  },
+  {
+   "method": "any_rain",
+   "gap": 0.0,
+   "days_wrong": 17.437,
+   "caught": 0.352,
+   "right_when_said": 0.724,
+   "overlap": 0.31
+  },
+  {
+   "method": "recent_rain",
+   "gap": 0.25,
+   "days_wrong": 17.158,
+   "caught": 0.472,
+   "right_when_said": 0.661,
+   "overlap": 0.38
+  },
+  {
+   "method": "any_rain",
+   "gap": 0.25,
+   "days_wrong": 17.447,
+   "caught": 0.359,
+   "right_when_said": 0.717,
+   "overlap": 0.314
+  },
+  {
+   "method": "recent_rain",
+   "gap": 0.5,
+   "days_wrong": 17.032,
+   "caught": 0.485,
+   "right_when_said": 0.661,
+   "overlap": 0.388
+  },
+  {
+   "method": "any_rain",
+   "gap": 0.5,
+   "days_wrong": 17.449,
+   "caught": 0.368,
+   "right_when_said": 0.709,
+   "overlap": 0.319
+  },
+  {
+   "method": "recent_rain",
+   "gap": null,
+   "days_wrong": 17.42,
+   "caught": 0.494,
+   "right_when_said": 0.642,
+   "overlap": 0.387
+  },
+  {
+   "method": "any_rain",
+   "gap": null,
+   "days_wrong": 17.74,
+   "caught": 0.379,
+   "right_when_said": 0.684,
+   "overlap": 0.323
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 10,
+   "gap": 0.0,
+   "days_wrong": 18.854,
+   "caught": 0.332,
+   "right_when_said": 0.651,
+   "overlap": 0.282
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 10,
+   "gap": 0.25,
+   "days_wrong": 18.743,
+   "caught": 0.329,
+   "right_when_said": 0.659,
+   "overlap": 0.281
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 10,
+   "gap": 0.5,
+   "days_wrong": 18.736,
+   "caught": 0.326,
+   "right_when_said": 0.662,
+   "overlap": 0.279
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 10,
+   "gap": null,
+   "days_wrong": 18.8,
+   "caught": 0.306,
+   "right_when_said": 0.672,
+   "overlap": 0.266
+  },
+  {
+   "method": "level_alone",
+   "radius_km": 10,
+   "gap": 0.25,
+   "days_wrong": 22.006,
+   "caught": 0.248,
+   "right_when_said": 0.513,
+   "overlap": 0.201
+  },
+  {
+   "method": "nearest_level_alone",
+   "radius_km": 10,
+   "gap": 0.25,
+   "days_wrong": 23.633,
+   "caught": 0.197,
+   "right_when_said": 0.433,
+   "overlap": 0.157
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 20,
+   "gap": 0.0,
+   "days_wrong": 16.867,
+   "caught": 0.508,
+   "right_when_said": 0.657,
+   "overlap": 0.401
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 20,
+   "gap": 0.25,
+   "days_wrong": 17.124,
+   "caught": 0.522,
+   "right_when_said": 0.643,
+   "overlap": 0.404
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 20,
+   "gap": 0.5,
+   "days_wrong": 17.521,
+   "caught": 0.509,
+   "right_when_said": 0.633,
+   "overlap": 0.393
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 20,
+   "gap": null,
+   "days_wrong": 18.665,
+   "caught": 0.502,
+   "right_when_said": 0.596,
+   "overlap": 0.375
+  },
+  {
+   "method": "level_alone",
+   "radius_km": 20,
+   "gap": 0.25,
+   "days_wrong": 21.375,
+   "caught": 0.404,
+   "right_when_said": 0.527,
+   "overlap": 0.296
+  },
+  {
+   "method": "nearest_level_alone",
+   "radius_km": 20,
+   "gap": 0.25,
+   "days_wrong": 24.441,
+   "caught": 0.264,
+   "right_when_said": 0.423,
+   "overlap": 0.194
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 30,
+   "gap": 0.0,
+   "days_wrong": 16.751,
+   "caught": 0.521,
+   "right_when_said": 0.657,
+   "overlap": 0.409
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 30,
+   "gap": 0.25,
+   "days_wrong": 17.046,
+   "caught": 0.523,
+   "right_when_said": 0.645,
+   "overlap": 0.406
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 30,
+   "gap": 0.5,
+   "days_wrong": 17.095,
+   "caught": 0.524,
+   "right_when_said": 0.643,
+   "overlap": 0.406
+  },
+  {
+   "method": "level_and_rain",
+   "radius_km": 30,
+   "gap": null,
+   "days_wrong": 18.044,
+   "caught": 0.518,
+   "right_when_said": 0.613,
+   "overlap": 0.39
+  },
+  {
+   "method": "level_alone",
+   "radius_km": 30,
+   "gap": 0.25,
+   "days_wrong": 20.432,
+   "caught": 0.449,
+   "right_when_said": 0.551,
+   "overlap": 0.329
+  },
+  {
+   "method": "nearest_level_alone",
+   "radius_km": 30,
+   "gap": 0.25,
+   "days_wrong": 24.441,
+   "caught": 0.264,
+   "right_when_said": 0.423,
+   "overlap": 0.194
+  }
+ ],
+ "best": {
+  "recent_rain": {
+   "method": "recent_rain",
+   "gap": 0.5,
+   "days_wrong": 17.032,
+   "caught": 0.485,
+   "right_when_said": 0.661,
+   "overlap": 0.388
+  },
+  "any_rain": {
+   "method": "any_rain",
+   "gap": null,
+   "days_wrong": 17.74,
+   "caught": 0.379,
+   "right_when_said": 0.684,
+   "overlap": 0.323
+  },
+  "level_and_rain": {
+   "method": "level_and_rain",
+   "radius_km": 20,
+   "gap": 0.25,
+   "days_wrong": 17.124,
+   "caught": 0.522,
+   "right_when_said": 0.643,
+   "overlap": 0.404
+  },
+  "level_alone": {
+   "method": "level_alone",
+   "radius_km": 30,
+   "gap": 0.25,
+   "days_wrong": 20.432,
+   "caught": 0.449,
+   "right_when_said": 0.551,
+   "overlap": 0.329
+  },
+  "nearest_level_alone": {
+   "method": "nearest_level_alone",
+   "radius_km": 20,
+   "gap": 0.25,
+   "days_wrong": 24.441,
+   "caught": 0.264,
+   "right_when_said": 0.423,
+   "overlap": 0.194
+  }
+ }
+}

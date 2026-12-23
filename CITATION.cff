@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it."
+title: "sewer-groundwater-england: which sewer overflows fill with groundwater and which with rain"
+authors:
+  - name: "Air & Flood Consultants"
+version: 0.1.0
+date-released: 2026-12-23
+license: Apache-2.0
+repository-code: "https://github.com/air-and-flood-consultants/sewer-groundwater-england"
+keywords: [sewer overflow, groundwater, infiltration, storm overflow, borehole, England, open data, event duration monitoring]

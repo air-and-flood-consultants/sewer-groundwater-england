@@ -1,0 +1,3411 @@
+{
+ "record": [
+  "2024-01-01",
+  "2026-10-31"
+ ],
+ "fitted_on": [
+  "2024-01-01",
+  "2025-10-31"
+ ],
+ "tested_on": [
+  "2025-11-01",
+  "2026-04-30"
+ ],
+ "test_days": 181,
+ "held_out": {
+  "square_km": 25,
+  "share": 0.3,
+  "seed": 20261223,
+  "squares": 66,
+  "drawn_from": 219
+ },
+ "settings": {
+  "radius": 20000,
+  "most": 25,
+  "gap": 0.25,
+  "rain_gap": 0.5
+ },
+ "overflows": {
+  "in_england": 14354,
+  "with_a_long_spill_in_the_record": 1870,
+  "with_a_long_spill_before_the_test": 1379,
+  "tested": 860,
+  "tested_and_held_out": 304
+ },
+ "winter": {
+  "given_a_level_held_out": {
+   "overflows": 59,
+   "squares": 23,
+   "days_spilling": 49.508,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 29.458,
+     "caught": 0.749,
+     "right_when_said": 0.685,
+     "overlap": 0.557,
+     "days_wrong_90pct": [
+      25.2,
+      35.2
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 36.169,
+     "caught": 0.676,
+     "right_when_said": 0.624,
+     "overlap": 0.481,
+     "days_wrong_90pct": [
+      29.4,
+      43.6
+     ],
+     "more_than_ours_90pct": [
+      2.6,
+      11.6
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 37.932,
+     "caught": 0.524,
+     "right_when_said": 0.644,
+     "overlap": 0.406,
+     "days_wrong_90pct": [
+      32.7,
+      43.5
+     ],
+     "more_than_ours_90pct": [
+      3.0,
+      12.4
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 41.068,
+     "caught": 0.53,
+     "right_when_said": 0.596,
+     "overlap": 0.39,
+     "days_wrong_90pct": [
+      34.8,
+      46.3
+     ],
+     "more_than_ours_90pct": [
+      3.6,
+      18.4
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 39.966,
+     "caught": 0.761,
+     "right_when_said": 0.572,
+     "overlap": 0.485,
+     "days_wrong_90pct": [
+      33.1,
+      47.5
+     ],
+     "more_than_ours_90pct": [
+      5.1,
+      16.0
+     ]
+    },
+    "never": {
+     "days_wrong": 49.508,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      37.2,
+      60.9
+     ],
+     "more_than_ours_90pct": [
+      6.9,
+      32.2
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 42.814,
+     "caught": 0.452,
+     "right_when_said": 0.588,
+     "overlap": 0.343,
+     "days_wrong_90pct": [
+      34.7,
+      49.4
+     ],
+     "more_than_ours_90pct": [
+      4.3,
+      21.0
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 46,
+     "both": 41,
+     "said_none": 5,
+     "said_one_that_did_not_come": 7,
+     "start": {
+      "middle_error_days": 9.0,
+      "within_7_days": 0.463,
+      "within_14_days": 0.61,
+      "middle_signed": 2.0
+     },
+     "stop": {
+      "middle_error_days": 6.0,
+      "within_7_days": 0.512,
+      "within_14_days": 0.756,
+      "middle_signed": 3.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 46,
+     "both": 25,
+     "said_none": 21,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 28.0,
+      "within_7_days": 0.16,
+      "within_14_days": 0.48,
+      "middle_signed": -13.0
+     },
+     "stop": {
+      "middle_error_days": 22.0,
+      "within_7_days": 0.24,
+      "within_14_days": 0.36,
+      "middle_signed": -11.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 46,
+     "both": 35,
+     "said_none": 11,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 17.0,
+      "within_7_days": 0.286,
+      "within_14_days": 0.486,
+      "middle_signed": -12.0
+     },
+     "stop": {
+      "middle_error_days": 13.0,
+      "within_7_days": 0.229,
+      "within_14_days": 0.514,
+      "middle_signed": -11.0
+     }
+    }
+   }
+  },
+  "given_a_level_other_squares": {
+   "overflows": 70,
+   "squares": 45,
+   "days_spilling": 56.814,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 30.1,
+     "caught": 0.785,
+     "right_when_said": 0.714,
+     "overlap": 0.597,
+     "days_wrong_90pct": [
+      25.3,
+      35.6
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 38.457,
+     "caught": 0.636,
+     "right_when_said": 0.67,
+     "overlap": 0.485,
+     "days_wrong_90pct": [
+      32.3,
+      44.8
+     ],
+     "more_than_ours_90pct": [
+      4.8,
+      12.2
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 37.586,
+     "caught": 0.532,
+     "right_when_said": 0.733,
+     "overlap": 0.446,
+     "days_wrong_90pct": [
+      31.1,
+      44.1
+     ],
+     "more_than_ours_90pct": [
+      -0.8,
+      15.2
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 40.086,
+     "caught": 0.664,
+     "right_when_said": 0.643,
+     "overlap": 0.485,
+     "days_wrong_90pct": [
+      33.2,
+      47.5
+     ],
+     "more_than_ours_90pct": [
+      2.4,
+      17.8
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 39.186,
+     "caught": 0.852,
+     "right_when_said": 0.611,
+     "overlap": 0.553,
+     "days_wrong_90pct": [
+      32.9,
+      45.9
+     ],
+     "more_than_ours_90pct": [
+      3.0,
+      15.5
+     ]
+    },
+    "never": {
+     "days_wrong": 56.814,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      48.5,
+      64.6
+     ],
+     "more_than_ours_90pct": [
+      16.4,
+      36.1
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 49.6,
+     "caught": 0.483,
+     "right_when_said": 0.576,
+     "overlap": 0.356,
+     "days_wrong_90pct": [
+      43.7,
+      55.7
+     ],
+     "more_than_ours_90pct": [
+      12.1,
+      26.9
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 56,
+     "both": 50,
+     "said_none": 6,
+     "said_one_that_did_not_come": 6,
+     "start": {
+      "middle_error_days": 9.5,
+      "within_7_days": 0.48,
+      "within_14_days": 0.68,
+      "middle_signed": 0.0
+     },
+     "stop": {
+      "middle_error_days": 8.0,
+      "within_7_days": 0.48,
+      "within_14_days": 0.7,
+      "middle_signed": 2.5
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 56,
+     "both": 40,
+     "said_none": 16,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 18.0,
+      "within_7_days": 0.125,
+      "within_14_days": 0.45,
+      "middle_signed": -6.0
+     },
+     "stop": {
+      "middle_error_days": 24.5,
+      "within_7_days": 0.25,
+      "within_14_days": 0.35,
+      "middle_signed": -14.5
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 56,
+     "both": 47,
+     "said_none": 9,
+     "said_one_that_did_not_come": 2,
+     "start": {
+      "middle_error_days": 13.0,
+      "within_7_days": 0.404,
+      "within_14_days": 0.553,
+      "middle_signed": -13.0
+     },
+     "stop": {
+      "middle_error_days": 12.0,
+      "within_7_days": 0.298,
+      "within_14_days": 0.574,
+      "middle_signed": -9.0
+     }
+    }
+   }
+  },
+  "groundwater_held_out": {
+   "overflows": 41,
+   "squares": 19,
+   "days_spilling": 57.707,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 29.78,
+     "caught": 0.794,
+     "right_when_said": 0.719,
+     "overlap": 0.606,
+     "days_wrong_90pct": [
+      23.5,
+      37.3
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 35.244,
+     "caught": 0.757,
+     "right_when_said": 0.673,
+     "overlap": 0.554,
+     "days_wrong_90pct": [
+      28.9,
+      43.9
+     ],
+     "more_than_ours_90pct": [
+      2.0,
+      10.5
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 37.829,
+     "caught": 0.589,
+     "right_when_said": 0.707,
+     "overlap": 0.473,
+     "days_wrong_90pct": [
+      31.9,
+      44.4
+     ],
+     "more_than_ours_90pct": [
+      1.5,
+      13.4
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 44.39,
+     "caught": 0.544,
+     "right_when_said": 0.634,
+     "overlap": 0.414,
+     "days_wrong_90pct": [
+      35.3,
+      51.1
+     ],
+     "more_than_ours_90pct": [
+      3.8,
+      22.7
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 40.927,
+     "caught": 0.77,
+     "right_when_said": 0.616,
+     "overlap": 0.521,
+     "days_wrong_90pct": [
+      32.8,
+      51.4
+     ],
+     "more_than_ours_90pct": [
+      4.3,
+      19.4
+     ]
+    },
+    "never": {
+     "days_wrong": 57.707,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      41.4,
+      70.3
+     ],
+     "more_than_ours_90pct": [
+      11.4,
+      41.1
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 44.61,
+     "caught": 0.533,
+     "right_when_said": 0.635,
+     "overlap": 0.408,
+     "days_wrong_90pct": [
+      33.7,
+      53.2
+     ],
+     "more_than_ours_90pct": [
+      2.6,
+      24.3
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 33,
+     "both": 32,
+     "said_none": 1,
+     "said_one_that_did_not_come": 5,
+     "start": {
+      "middle_error_days": 8.5,
+      "within_7_days": 0.469,
+      "within_14_days": 0.625,
+      "middle_signed": 5.5
+     },
+     "stop": {
+      "middle_error_days": 7.0,
+      "within_7_days": 0.5,
+      "within_14_days": 0.75,
+      "middle_signed": 1.5
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 33,
+     "both": 21,
+     "said_none": 12,
+     "said_one_that_did_not_come": 0,
+     "start": {
+      "middle_error_days": 14.0,
+      "within_7_days": 0.19,
+      "within_14_days": 0.524,
+      "middle_signed": -12.0
+     },
+     "stop": {
+      "middle_error_days": 17.0,
+      "within_7_days": 0.286,
+      "within_14_days": 0.429,
+      "middle_signed": -7.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 33,
+     "both": 26,
+     "said_none": 7,
+     "said_one_that_did_not_come": 0,
+     "start": {
+      "middle_error_days": 16.0,
+      "within_7_days": 0.269,
+      "within_14_days": 0.5,
+      "middle_signed": -13.0
+     },
+     "stop": {
+      "middle_error_days": 22.0,
+      "within_7_days": 0.115,
+      "within_14_days": 0.423,
+      "middle_signed": -19.0
+     }
+    }
+   }
+  },
+  "groundwater_other_squares": {
+   "overflows": 43,
+   "squares": 30,
+   "days_spilling": 57.698,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 26.674,
+     "caught": 0.813,
+     "right_when_said": 0.747,
+     "overlap": 0.638,
+     "days_wrong_90pct": [
+      21.7,
+      32.4
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 32.535,
+     "caught": 0.72,
+     "right_when_said": 0.717,
+     "overlap": 0.561,
+     "days_wrong_90pct": [
+      26.2,
+      39.8
+     ],
+     "more_than_ours_90pct": [
+      2.4,
+      10.0
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 39.209,
+     "caught": 0.55,
+     "right_when_said": 0.706,
+     "overlap": 0.447,
+     "days_wrong_90pct": [
+      30.9,
+      48.7
+     ],
+     "more_than_ours_90pct": [
+      3.8,
+      21.7
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 47.023,
+     "caught": 0.618,
+     "right_when_said": 0.588,
+     "overlap": 0.431,
+     "days_wrong_90pct": [
+      37.3,
+      57.0
+     ],
+     "more_than_ours_90pct": [
+      11.3,
+      28.9
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 40.791,
+     "caught": 0.858,
+     "right_when_said": 0.603,
+     "overlap": 0.548,
+     "days_wrong_90pct": [
+      32.8,
+      50.2
+     ],
+     "more_than_ours_90pct": [
+      6.7,
+      22.9
+     ]
+    },
+    "never": {
+     "days_wrong": 57.698,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      48.4,
+      67.8
+     ],
+     "more_than_ours_90pct": [
+      20.0,
+      42.0
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 51.535,
+     "caught": 0.538,
+     "right_when_said": 0.555,
+     "overlap": 0.376,
+     "days_wrong_90pct": [
+      43.2,
+      60.0
+     ],
+     "more_than_ours_90pct": [
+      16.1,
+      33.4
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 35,
+     "both": 33,
+     "said_none": 2,
+     "said_one_that_did_not_come": 3,
+     "start": {
+      "middle_error_days": 10.0,
+      "within_7_days": 0.455,
+      "within_14_days": 0.697,
+      "middle_signed": 0.0
+     },
+     "stop": {
+      "middle_error_days": 6.0,
+      "within_7_days": 0.576,
+      "within_14_days": 0.727,
+      "middle_signed": 2.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 35,
+     "both": 25,
+     "said_none": 10,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 31.0,
+      "within_7_days": 0.16,
+      "within_14_days": 0.44,
+      "middle_signed": -9.0
+     },
+     "stop": {
+      "middle_error_days": 15.0,
+      "within_7_days": 0.32,
+      "within_14_days": 0.48,
+      "middle_signed": -2.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 35,
+     "both": 28,
+     "said_none": 7,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 19.0,
+      "within_7_days": 0.25,
+      "within_14_days": 0.429,
+      "middle_signed": -19.0
+     },
+     "stop": {
+      "middle_error_days": 19.0,
+      "within_7_days": 0.25,
+      "within_14_days": 0.393,
+      "middle_signed": -17.0
+     }
+    }
+   }
+  },
+  "mixed_held_out": {
+   "overflows": 18,
+   "squares": 11,
+   "days_spilling": 30.833,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 28.722,
+     "caught": 0.557,
+     "right_when_said": 0.533,
+     "overlap": 0.374,
+     "days_wrong_90pct": [
+      22.5,
+      34.2
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 38.278,
+     "caught": 0.33,
+     "right_when_said": 0.366,
+     "overlap": 0.21,
+     "days_wrong_90pct": [
+      26.9,
+      49.5
+     ],
+     "more_than_ours_90pct": [
+      2.4,
+      16.8
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 38.167,
+     "caught": 0.249,
+     "right_when_said": 0.338,
+     "overlap": 0.167,
+     "days_wrong_90pct": [
+      28.5,
+      47.9
+     ],
+     "more_than_ours_90pct": [
+      2.2,
+      17.1
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 33.5,
+     "caught": 0.468,
+     "right_when_said": 0.458,
+     "overlap": 0.301,
+     "days_wrong_90pct": [
+      26.3,
+      40.1
+     ],
+     "more_than_ours_90pct": [
+      -1.7,
+      11.7
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 37.778,
+     "caught": 0.724,
+     "right_when_said": 0.433,
+     "overlap": 0.372,
+     "days_wrong_90pct": [
+      29.8,
+      44.5
+     ],
+     "more_than_ours_90pct": [
+      2.5,
+      13.9
+     ]
+    },
+    "never": {
+     "days_wrong": 30.833,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      21.5,
+      38.1
+     ],
+     "more_than_ours_90pct": [
+      -7.2,
+      8.6
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 38.722,
+     "caught": 0.106,
+     "right_when_said": 0.227,
+     "overlap": 0.078,
+     "days_wrong_90pct": [
+      29.6,
+      47.1
+     ],
+     "more_than_ours_90pct": [
+      2.3,
+      16.9
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 13,
+     "both": 9,
+     "said_none": 4,
+     "said_one_that_did_not_come": 2,
+     "start": {
+      "middle_error_days": 13.0,
+      "within_7_days": 0.444,
+      "within_14_days": 0.556,
+      "middle_signed": -7.0
+     },
+     "stop": {
+      "middle_error_days": 5.0,
+      "within_7_days": 0.556,
+      "within_14_days": 0.778,
+      "middle_signed": 3.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 13,
+     "both": 4,
+     "said_none": 9,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 50.5,
+      "within_7_days": 0.0,
+      "within_14_days": 0.25,
+      "middle_signed": -50.5
+     },
+     "stop": {
+      "middle_error_days": 74.5,
+      "within_7_days": 0.0,
+      "within_14_days": 0.0,
+      "middle_signed": -74.5
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 13,
+     "both": 9,
+     "said_none": 4,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 17.0,
+      "within_7_days": 0.333,
+      "within_14_days": 0.444,
+      "middle_signed": -12.0
+     },
+     "stop": {
+      "middle_error_days": 7.0,
+      "within_7_days": 0.556,
+      "within_14_days": 0.778,
+      "middle_signed": -6.0
+     }
+    }
+   }
+  },
+  "mixed_other_squares": {
+   "overflows": 27,
+   "squares": 24,
+   "days_spilling": 55.407,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 35.556,
+     "caught": 0.737,
+     "right_when_said": 0.66,
+     "overlap": 0.535,
+     "days_wrong_90pct": [
+      26.8,
+      46.0
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 47.889,
+     "caught": 0.497,
+     "right_when_said": 0.579,
+     "overlap": 0.365,
+     "days_wrong_90pct": [
+      36.8,
+      60.4
+     ],
+     "more_than_ours_90pct": [
+      6.0,
+      19.2
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 35.0,
+     "caught": 0.502,
+     "right_when_said": 0.79,
+     "overlap": 0.443,
+     "days_wrong_90pct": [
+      27.6,
+      42.5
+     ],
+     "more_than_ours_90pct": [
+      -14.7,
+      11.3
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 29.037,
+     "caught": 0.739,
+     "right_when_said": 0.737,
+     "overlap": 0.585,
+     "days_wrong_90pct": [
+      23.3,
+      34.8
+     ],
+     "more_than_ours_90pct": [
+      -17.4,
+      3.2
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 36.63,
+     "caught": 0.842,
+     "right_when_said": 0.626,
+     "overlap": 0.56,
+     "days_wrong_90pct": [
+      28.3,
+      45.9
+     ],
+     "more_than_ours_90pct": [
+      -7.3,
+      9.3
+     ]
+    },
+    "never": {
+     "days_wrong": 55.407,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      42.7,
+      67.6
+     ],
+     "more_than_ours_90pct": [
+      1.7,
+      36.3
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 46.519,
+     "caught": 0.391,
+     "right_when_said": 0.629,
+     "overlap": 0.318,
+     "days_wrong_90pct": [
+      38.9,
+      53.4
+     ],
+     "more_than_ours_90pct": [
+      -2.7,
+      22.4
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 21,
+     "both": 17,
+     "said_none": 4,
+     "said_one_that_did_not_come": 3,
+     "start": {
+      "middle_error_days": 6.0,
+      "within_7_days": 0.529,
+      "within_14_days": 0.647,
+      "middle_signed": -1.0
+     },
+     "stop": {
+      "middle_error_days": 12.0,
+      "within_7_days": 0.294,
+      "within_14_days": 0.647,
+      "middle_signed": 8.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 21,
+     "both": 15,
+     "said_none": 6,
+     "said_one_that_did_not_come": 0,
+     "start": {
+      "middle_error_days": 15.0,
+      "within_7_days": 0.067,
+      "within_14_days": 0.467,
+      "middle_signed": 9.0
+     },
+     "stop": {
+      "middle_error_days": 38.0,
+      "within_7_days": 0.133,
+      "within_14_days": 0.133,
+      "middle_signed": -38.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 21,
+     "both": 19,
+     "said_none": 2,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 5.0,
+      "within_7_days": 0.632,
+      "within_14_days": 0.737,
+      "middle_signed": -4.0
+     },
+     "stop": {
+      "middle_error_days": 9.0,
+      "within_7_days": 0.368,
+      "within_14_days": 0.842,
+      "middle_signed": -7.0
+     }
+    }
+   }
+  },
+  "rain_held_out": {
+   "overflows": 212,
+   "squares": 53,
+   "days_spilling": 32.472,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 27.127,
+     "caught": 0.415,
+     "right_when_said": 0.624,
+     "overlap": 0.332,
+     "days_wrong_90pct": [
+      24.3,
+      30.4
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 31.599,
+     "caught": 0.221,
+     "right_when_said": 0.532,
+     "overlap": 0.185,
+     "days_wrong_90pct": [
+      28.6,
+      34.8
+     ],
+     "more_than_ours_90pct": [
+      2.6,
+      6.3
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 34.024,
+     "caught": 0.138,
+     "right_when_said": 0.426,
+     "overlap": 0.116,
+     "days_wrong_90pct": [
+      30.9,
+      37.3
+     ],
+     "more_than_ours_90pct": [
+      5.1,
+      8.7
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 25.259,
+     "caught": 0.477,
+     "right_when_said": 0.652,
+     "overlap": 0.38,
+     "days_wrong_90pct": [
+      23.4,
+      27.5
+     ],
+     "more_than_ours_90pct": [
+      -4.1,
+      -0.0
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 30.453,
+     "caught": 0.551,
+     "right_when_said": 0.53,
+     "overlap": 0.37,
+     "days_wrong_90pct": [
+      27.7,
+      33.9
+     ],
+     "more_than_ours_90pct": [
+      1.0,
+      5.5
+     ]
+    },
+    "never": {
+     "days_wrong": 32.472,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      29.1,
+      36.0
+     ],
+     "more_than_ours_90pct": [
+      2.8,
+      7.8
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 36.425,
+     "caught": 0.146,
+     "right_when_said": 0.353,
+     "overlap": 0.115,
+     "days_wrong_90pct": [
+      33.3,
+      39.6
+     ],
+     "more_than_ours_90pct": [
+      6.9,
+      11.7
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 135,
+     "both": 84,
+     "said_none": 51,
+     "said_one_that_did_not_come": 25,
+     "start": {
+      "middle_error_days": 9.0,
+      "within_7_days": 0.476,
+      "within_14_days": 0.655,
+      "middle_signed": 4.5
+     },
+     "stop": {
+      "middle_error_days": 4.5,
+      "within_7_days": 0.631,
+      "within_14_days": 0.857,
+      "middle_signed": 0.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 135,
+     "both": 33,
+     "said_none": 102,
+     "said_one_that_did_not_come": 6,
+     "start": {
+      "middle_error_days": 47.0,
+      "within_7_days": 0.091,
+      "within_14_days": 0.242,
+      "middle_signed": -46.0
+     },
+     "stop": {
+      "middle_error_days": 75.0,
+      "within_7_days": 0.03,
+      "within_14_days": 0.061,
+      "middle_signed": -75.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 135,
+     "both": 91,
+     "said_none": 44,
+     "said_one_that_did_not_come": 14,
+     "start": {
+      "middle_error_days": 8.0,
+      "within_7_days": 0.462,
+      "within_14_days": 0.604,
+      "middle_signed": 0.0
+     },
+     "stop": {
+      "middle_error_days": 7.0,
+      "within_7_days": 0.538,
+      "within_14_days": 0.769,
+      "middle_signed": -3.0
+     }
+    }
+   }
+  },
+  "rain_other_squares": {
+   "overflows": 399,
+   "squares": 110,
+   "days_spilling": 35.632,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 26.073,
+     "caught": 0.516,
+     "right_when_said": 0.676,
+     "overlap": 0.413,
+     "days_wrong_90pct": [
+      24.3,
+      28.0
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 32.479,
+     "caught": 0.337,
+     "right_when_said": 0.575,
+     "overlap": 0.27,
+     "days_wrong_90pct": [
+      30.2,
+      34.9
+     ],
+     "more_than_ours_90pct": [
+      4.8,
+      8.3
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 32.885,
+     "caught": 0.252,
+     "right_when_said": 0.59,
+     "overlap": 0.214,
+     "days_wrong_90pct": [
+      30.7,
+      35.2
+     ],
+     "more_than_ours_90pct": [
+      5.2,
+      8.5
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 26.07,
+     "caught": 0.488,
+     "right_when_said": 0.69,
+     "overlap": 0.4,
+     "days_wrong_90pct": [
+      24.3,
+      28.0
+     ],
+     "more_than_ours_90pct": [
+      -1.8,
+      1.9
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 29.221,
+     "caught": 0.529,
+     "right_when_said": 0.602,
+     "overlap": 0.392,
+     "days_wrong_90pct": [
+      27.3,
+      31.2
+     ],
+     "more_than_ours_90pct": [
+      1.3,
+      5.0
+     ]
+    },
+    "never": {
+     "days_wrong": 35.632,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      32.6,
+      38.7
+     ],
+     "more_than_ours_90pct": [
+      6.9,
+      12.1
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 40.596,
+     "caught": 0.172,
+     "right_when_said": 0.356,
+     "overlap": 0.131,
+     "days_wrong_90pct": [
+      38.1,
+      43.1
+     ],
+     "more_than_ours_90pct": [
+      12.4,
+      16.6
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 253,
+     "both": 166,
+     "said_none": 87,
+     "said_one_that_did_not_come": 39,
+     "start": {
+      "middle_error_days": 7.0,
+      "within_7_days": 0.548,
+      "within_14_days": 0.639,
+      "middle_signed": 1.0
+     },
+     "stop": {
+      "middle_error_days": 4.0,
+      "within_7_days": 0.633,
+      "within_14_days": 0.789,
+      "middle_signed": 1.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 253,
+     "both": 73,
+     "said_none": 180,
+     "said_one_that_did_not_come": 16,
+     "start": {
+      "middle_error_days": 19.0,
+      "within_7_days": 0.096,
+      "within_14_days": 0.397,
+      "middle_signed": -10.0
+     },
+     "stop": {
+      "middle_error_days": 75.0,
+      "within_7_days": 0.014,
+      "within_14_days": 0.082,
+      "middle_signed": -75.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 253,
+     "both": 147,
+     "said_none": 106,
+     "said_one_that_did_not_come": 30,
+     "start": {
+      "middle_error_days": 9.0,
+      "within_7_days": 0.497,
+      "within_14_days": 0.599,
+      "middle_signed": -1.0
+     },
+     "stop": {
+      "middle_error_days": 6.0,
+      "within_7_days": 0.571,
+      "within_14_days": 0.735,
+      "middle_signed": -3.0
+     }
+    }
+   }
+  },
+  "not_clear_held_out": {
+   "overflows": 33,
+   "squares": 22,
+   "days_spilling": 29.273,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 27.879,
+     "caught": 0.51,
+     "right_when_said": 0.524,
+     "overlap": 0.349,
+     "days_wrong_90pct": [
+      21.4,
+      35.6
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 32.364,
+     "caught": 0.343,
+     "right_when_said": 0.433,
+     "overlap": 0.237,
+     "days_wrong_90pct": [
+      24.8,
+      39.8
+     ],
+     "more_than_ours_90pct": [
+      0.5,
+      8.4
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 30.303,
+     "caught": 0.196,
+     "right_when_said": 0.459,
+     "overlap": 0.159,
+     "days_wrong_90pct": [
+      23.2,
+      37.9
+     ],
+     "more_than_ours_90pct": [
+      -2.2,
+      7.1
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 27.364,
+     "caught": 0.48,
+     "right_when_said": 0.536,
+     "overlap": 0.339,
+     "days_wrong_90pct": [
+      21.4,
+      33.2
+     ],
+     "more_than_ours_90pct": [
+      -9.0,
+      7.3
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 35.697,
+     "caught": 0.649,
+     "right_when_said": 0.428,
+     "overlap": 0.347,
+     "days_wrong_90pct": [
+      29.1,
+      42.6
+     ],
+     "more_than_ours_90pct": [
+      -0.9,
+      15.6
+     ]
+    },
+    "never": {
+     "days_wrong": 29.273,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      22.7,
+      36.6
+     ],
+     "more_than_ours_90pct": [
+      -5.7,
+      8.4
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 38.061,
+     "caught": 0.304,
+     "right_when_said": 0.335,
+     "overlap": 0.19,
+     "days_wrong_90pct": [
+      31.5,
+      43.8
+     ],
+     "more_than_ours_90pct": [
+      2.6,
+      16.8
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 20,
+     "both": 16,
+     "said_none": 4,
+     "said_one_that_did_not_come": 4,
+     "start": {
+      "middle_error_days": 18.5,
+      "within_7_days": 0.188,
+      "within_14_days": 0.375,
+      "middle_signed": 6.0
+     },
+     "stop": {
+      "middle_error_days": 7.5,
+      "within_7_days": 0.5,
+      "within_14_days": 0.562,
+      "middle_signed": 2.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 20,
+     "both": 13,
+     "said_none": 7,
+     "said_one_that_did_not_come": 3,
+     "start": {
+      "middle_error_days": 49.0,
+      "within_7_days": 0.0,
+      "within_14_days": 0.231,
+      "middle_signed": -40.0
+     },
+     "stop": {
+      "middle_error_days": 40.0,
+      "within_7_days": 0.231,
+      "within_14_days": 0.231,
+      "middle_signed": -36.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 20,
+     "both": 11,
+     "said_none": 9,
+     "said_one_that_did_not_come": 4,
+     "start": {
+      "middle_error_days": 30.0,
+      "within_7_days": 0.273,
+      "within_14_days": 0.455,
+      "middle_signed": -8.0
+     },
+     "stop": {
+      "middle_error_days": 5.0,
+      "within_7_days": 0.545,
+      "within_14_days": 0.636,
+      "middle_signed": -5.0
+     }
+    }
+   }
+  },
+  "not_clear_other_squares": {
+   "overflows": 87,
+   "squares": 54,
+   "days_spilling": 45.023,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 37.759,
+     "caught": 0.401,
+     "right_when_said": 0.626,
+     "overlap": 0.323,
+     "days_wrong_90pct": [
+      32.1,
+      44.0
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 41.954,
+     "caught": 0.243,
+     "right_when_said": 0.581,
+     "overlap": 0.207,
+     "days_wrong_90pct": [
+      36.1,
+      48.5
+     ],
+     "more_than_ours_90pct": [
+      1.3,
+      6.9
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 41.655,
+     "caught": 0.149,
+     "right_when_said": 0.667,
+     "overlap": 0.139,
+     "days_wrong_90pct": [
+      35.3,
+      48.4
+     ],
+     "more_than_ours_90pct": [
+      0.1,
+      7.4
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 35.908,
+     "caught": 0.496,
+     "right_when_said": 0.628,
+     "overlap": 0.383,
+     "days_wrong_90pct": [
+      31.5,
+      40.2
+     ],
+     "more_than_ours_90pct": [
+      -8.7,
+      3.9
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 38.54,
+     "caught": 0.601,
+     "right_when_said": 0.568,
+     "overlap": 0.412,
+     "days_wrong_90pct": [
+      33.5,
+      43.5
+     ],
+     "more_than_ours_90pct": [
+      -6.9,
+      7.8
+     ]
+    },
+    "never": {
+     "days_wrong": 45.023,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      38.3,
+      52.0
+     ],
+     "more_than_ours_90pct": [
+      2.7,
+      11.7
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 49.299,
+     "caught": 0.25,
+     "right_when_said": 0.42,
+     "overlap": 0.186,
+     "days_wrong_90pct": [
+      44.7,
+      53.9
+     ],
+     "more_than_ours_90pct": [
+      6.5,
+      16.2
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 60,
+     "both": 39,
+     "said_none": 21,
+     "said_one_that_did_not_come": 11,
+     "start": {
+      "middle_error_days": 17.0,
+      "within_7_days": 0.41,
+      "within_14_days": 0.462,
+      "middle_signed": 6.0
+     },
+     "stop": {
+      "middle_error_days": 6.0,
+      "within_7_days": 0.564,
+      "within_14_days": 0.769,
+      "middle_signed": 0.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 60,
+     "both": 30,
+     "said_none": 30,
+     "said_one_that_did_not_come": 11,
+     "start": {
+      "middle_error_days": 24.5,
+      "within_7_days": 0.2,
+      "within_14_days": 0.367,
+      "middle_signed": -11.5
+     },
+     "stop": {
+      "middle_error_days": 58.5,
+      "within_7_days": 0.033,
+      "within_14_days": 0.167,
+      "middle_signed": -58.5
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 60,
+     "both": 40,
+     "said_none": 20,
+     "said_one_that_did_not_come": 5,
+     "start": {
+      "middle_error_days": 27.0,
+      "within_7_days": 0.325,
+      "within_14_days": 0.35,
+      "middle_signed": -17.5
+     },
+     "stop": {
+      "middle_error_days": 10.5,
+      "within_7_days": 0.425,
+      "within_14_days": 0.625,
+      "middle_signed": -6.0
+     }
+    }
+   }
+  },
+  "all_held_out": {
+   "overflows": 304,
+   "squares": 56,
+   "days_spilling": 35.431,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 27.661,
+     "caught": 0.514,
+     "right_when_said": 0.636,
+     "overlap": 0.397,
+     "days_wrong_90pct": [
+      25.1,
+      30.5
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 32.569,
+     "caught": 0.355,
+     "right_when_said": 0.564,
+     "overlap": 0.279,
+     "days_wrong_90pct": [
+      29.7,
+      35.6
+     ],
+     "more_than_ours_90pct": [
+      3.1,
+      6.7
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 34.378,
+     "caught": 0.248,
+     "right_when_said": 0.532,
+     "overlap": 0.203,
+     "days_wrong_90pct": [
+      31.7,
+      37.3
+     ],
+     "more_than_ours_90pct": [
+      4.9,
+      8.6
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 28.556,
+     "caught": 0.492,
+     "right_when_said": 0.623,
+     "overlap": 0.379,
+     "days_wrong_90pct": [
+      25.9,
+      31.2
+     ],
+     "more_than_ours_90pct": [
+      -1.9,
+      3.4
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 32.868,
+     "caught": 0.617,
+     "right_when_said": 0.531,
+     "overlap": 0.399,
+     "days_wrong_90pct": [
+      29.9,
+      35.9
+     ],
+     "more_than_ours_90pct": [
+      2.7,
+      7.6
+     ]
+    },
+    "never": {
+     "days_wrong": 35.431,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      31.3,
+      40.0
+     ],
+     "more_than_ours_90pct": [
+      3.8,
+      11.9
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 37.842,
+     "caught": 0.243,
+     "right_when_said": 0.439,
+     "overlap": 0.185,
+     "days_wrong_90pct": [
+      34.6,
+      41.2
+     ],
+     "more_than_ours_90pct": [
+      7.1,
+      13.2
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 201,
+     "both": 141,
+     "said_none": 60,
+     "said_one_that_did_not_come": 36,
+     "start": {
+      "middle_error_days": 10.0,
+      "within_7_days": 0.44,
+      "within_14_days": 0.61,
+      "middle_signed": 4.0
+     },
+     "stop": {
+      "middle_error_days": 6.0,
+      "within_7_days": 0.582,
+      "within_14_days": 0.794,
+      "middle_signed": 1.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 201,
+     "both": 71,
+     "said_none": 130,
+     "said_one_that_did_not_come": 10,
+     "start": {
+      "middle_error_days": 46.0,
+      "within_7_days": 0.099,
+      "within_14_days": 0.324,
+      "middle_signed": -46.0
+     },
+     "stop": {
+      "middle_error_days": 70.0,
+      "within_7_days": 0.141,
+      "within_14_days": 0.197,
+      "middle_signed": -66.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 201,
+     "both": 137,
+     "said_none": 64,
+     "said_one_that_did_not_come": 19,
+     "start": {
+      "middle_error_days": 11.0,
+      "within_7_days": 0.401,
+      "within_14_days": 0.562,
+      "middle_signed": -1.0
+     },
+     "stop": {
+      "middle_error_days": 9.0,
+      "within_7_days": 0.46,
+      "within_14_days": 0.693,
+      "middle_signed": -6.0
+     }
+    }
+   }
+  },
+  "all_other_squares": {
+   "overflows": 556,
+   "squares": 123,
+   "days_spilling": 39.768,
+   "methods": {
+    "level_and_rain": {
+     "days_wrong": 28.408,
+     "caught": 0.544,
+     "right_when_said": 0.678,
+     "overlap": 0.432,
+     "days_wrong_90pct": [
+      26.5,
+      30.3
+     ],
+     "more_than_ours_90pct": [
+      0.0,
+      0.0
+     ]
+    },
+    "level_alone": {
+     "days_wrong": 34.714,
+     "caught": 0.375,
+     "right_when_said": 0.602,
+     "overlap": 0.3,
+     "days_wrong_90pct": [
+      32.3,
+      37.0
+     ],
+     "more_than_ours_90pct": [
+      4.9,
+      7.7
+     ]
+    },
+    "nearest_level_alone": {
+     "days_wrong": 34.849,
+     "caught": 0.284,
+     "right_when_said": 0.639,
+     "overlap": 0.245,
+     "days_wrong_90pct": [
+      32.5,
+      37.2
+     ],
+     "more_than_ours_90pct": [
+      4.6,
+      8.3
+     ]
+    },
+    "recent_rain": {
+     "days_wrong": 29.374,
+     "caught": 0.521,
+     "right_when_said": 0.667,
+     "overlap": 0.414,
+     "days_wrong_90pct": [
+      27.4,
+      31.3
+     ],
+     "more_than_ours_90pct": [
+      -1.2,
+      3.2
+     ]
+    },
+    "any_rain": {
+     "days_wrong": 31.933,
+     "caught": 0.6,
+     "right_when_said": 0.598,
+     "overlap": 0.428,
+     "days_wrong_90pct": [
+      29.8,
+      34.1
+     ],
+     "more_than_ours_90pct": [
+      1.3,
+      5.7
+     ]
+    },
+    "never": {
+     "days_wrong": 39.768,
+     "caught": 0.0,
+     "right_when_said": 0.0,
+     "overlap": 0.0,
+     "days_wrong_90pct": [
+      36.5,
+      42.8
+     ],
+     "more_than_ours_90pct": [
+      8.6,
+      14.0
+     ]
+    },
+    "last_winter": {
+     "days_wrong": 43.092,
+     "caught": 0.242,
+     "right_when_said": 0.426,
+     "overlap": 0.182,
+     "days_wrong_90pct": [
+      40.8,
+      45.2
+     ],
+     "more_than_ours_90pct": [
+      12.5,
+      16.7
+     ]
+    }
+   },
+   "dates": {
+    "level_and_rain": {
+     "had_long_spill": 369,
+     "both": 255,
+     "said_none": 114,
+     "said_one_that_did_not_come": 56,
+     "start": {
+      "middle_error_days": 7.0,
+      "within_7_days": 0.514,
+      "within_14_days": 0.62,
+      "middle_signed": 1.0
+     },
+     "stop": {
+      "middle_error_days": 5.0,
+      "within_7_days": 0.592,
+      "within_14_days": 0.769,
+      "middle_signed": 1.0
+     }
+    },
+    "last_winter": {
+     "had_long_spill": 369,
+     "both": 143,
+     "said_none": 226,
+     "said_one_that_did_not_come": 28,
+     "start": {
+      "middle_error_days": 22.0,
+      "within_7_days": 0.126,
+      "within_14_days": 0.406,
+      "middle_signed": -10.0
+     },
+     "stop": {
+      "middle_error_days": 70.0,
+      "within_7_days": 0.084,
+      "within_14_days": 0.175,
+      "middle_signed": -70.0
+     }
+    },
+    "recent_rain": {
+     "had_long_spill": 369,
+     "both": 234,
+     "said_none": 135,
+     "said_one_that_did_not_come": 37,
+     "start": {
+      "middle_error_days": 12.0,
+      "within_7_days": 0.449,
+      "within_14_days": 0.547,
+      "middle_signed": -2.0
+     },
+     "stop": {
+      "middle_error_days": 8.0,
+      "within_7_days": 0.491,
+      "within_14_days": 0.684,
+      "middle_signed": -5.0
+     }
+    }
+   }
+  }
+ },
+ "looking_ahead": {
+  "1": {
+   "same_as_today": {
+    "days_wrong": 7.898,
+    "caught": 0.92,
+    "right_when_said": 0.92,
+    "overlap": 0.852,
+    "days_wrong_90pct": [
+     6.3,
+     9.5
+    ],
+    "more_than_ours_90pct": [
+     -24.7,
+     -15.1
+    ]
+   },
+   "with_the_level": {
+    "days_wrong": 27.017,
+    "caught": 0.762,
+    "right_when_said": 0.712,
+    "overlap": 0.583,
+    "days_wrong_90pct": [
+     22.9,
+     32.6
+    ],
+    "more_than_ours_90pct": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "7": {
+   "same_as_today": {
+    "days_wrong": 22.22,
+    "caught": 0.775,
+    "right_when_said": 0.776,
+    "overlap": 0.633,
+    "days_wrong_90pct": [
+     18.7,
+     25.0
+    ],
+    "more_than_ours_90pct": [
+     -17.6,
+     -7.7
+    ]
+   },
+   "with_the_level": {
+    "days_wrong": 34.085,
+    "caught": 0.689,
+    "right_when_said": 0.646,
+    "overlap": 0.5,
+    "days_wrong_90pct": [
+     29.8,
+     39.5
+    ],
+    "more_than_ours_90pct": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "14": {
+   "same_as_today": {
+    "days_wrong": 32.864,
+    "caught": 0.669,
+    "right_when_said": 0.668,
+    "overlap": 0.502,
+    "days_wrong_90pct": [
+     27.5,
+     37.3
+    ],
+    "more_than_ours_90pct": [
+     -15.4,
+     -4.9
+    ]
+   },
+   "with_the_level": {
+    "days_wrong": 42.407,
+    "caught": 0.602,
+    "right_when_said": 0.568,
+    "overlap": 0.413,
+    "days_wrong_90pct": [
+     37.3,
+     47.7
+    ],
+    "more_than_ours_90pct": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "28": {
+   "same_as_today": {
+    "days_wrong": 50.441,
+    "caught": 0.489,
+    "right_when_said": 0.491,
+    "overlap": 0.324,
+    "days_wrong_90pct": [
+     42.3,
+     57.3
+    ],
+    "more_than_ours_90pct": [
+     -14.0,
+     -2.4
+    ]
+   },
+   "with_the_level": {
+    "days_wrong": 57.966,
+    "caught": 0.437,
+    "right_when_said": 0.418,
+    "overlap": 0.272,
+    "days_wrong_90pct": [
+     49.5,
+     65.3
+    ],
+    "more_than_ours_90pct": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "added_later": {
+  "rivals": {
+   "held_out": {
+    "overflows": 59,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 29.458,
+      "caught": 0.749,
+      "right_when_said": 0.685,
+      "overlap": 0.557,
+      "days_wrong_90pct": [
+       25.2,
+       35.2
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 41.068,
+      "caught": 0.53,
+      "right_when_said": 0.596,
+      "overlap": 0.39,
+      "days_wrong_90pct": [
+       34.8,
+       46.3
+      ],
+      "more_than_ours_90pct": [
+       3.6,
+       18.4
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 42.814,
+      "caught": 0.452,
+      "right_when_said": 0.588,
+      "overlap": 0.343,
+      "days_wrong_90pct": [
+       34.7,
+       49.4
+      ],
+      "more_than_ours_90pct": [
+       4.3,
+       21.0
+      ]
+     },
+     "never": {
+      "days_wrong": 49.508,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       37.2,
+       60.9
+      ],
+      "more_than_ours_90pct": [
+       6.9,
+       32.2
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 31.153,
+      "caught": 0.633,
+      "right_when_said": 0.707,
+      "overlap": 0.502,
+      "days_wrong_90pct": [
+       26.2,
+       37.4
+      ],
+      "more_than_ours_90pct": [
+       -1.3,
+       4.6
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 32.22,
+      "caught": 0.669,
+      "right_when_said": 0.677,
+      "overlap": 0.507,
+      "days_wrong_90pct": [
+       26.8,
+       39.2
+      ],
+      "more_than_ours_90pct": [
+       -0.1,
+       5.8
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 36.356,
+      "caught": 0.768,
+      "right_when_said": 0.605,
+      "overlap": 0.511,
+      "days_wrong_90pct": [
+       30.2,
+       43.2
+      ],
+      "more_than_ours_90pct": [
+       2.1,
+       11.9
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 66.288,
+      "caught": 0.739,
+      "right_when_said": 0.407,
+      "overlap": 0.356,
+      "days_wrong_90pct": [
+       60.8,
+       72.1
+      ],
+      "more_than_ours_90pct": [
+       30.3,
+       43.2
+      ]
+     }
+    },
+    "dates": {
+     "average_level_and_rain": {
+      "had_long_spill": 46,
+      "both": 39,
+      "said_none": 7,
+      "said_one_that_did_not_come": 5,
+      "start": {
+       "middle_error_days": 15.0,
+       "within_7_days": 0.333,
+       "within_14_days": 0.462,
+       "middle_signed": 9.0
+      },
+      "stop": {
+       "middle_error_days": 5.0,
+       "within_7_days": 0.59,
+       "within_14_days": 0.795,
+       "middle_signed": 2.0
+      }
+     },
+     "nearest_level_and_rain": {
+      "had_long_spill": 46,
+      "both": 37,
+      "said_none": 9,
+      "said_one_that_did_not_come": 6,
+      "start": {
+       "middle_error_days": 10.0,
+       "within_7_days": 0.378,
+       "within_14_days": 0.622,
+       "middle_signed": 1.0
+      },
+      "stop": {
+       "middle_error_days": 6.0,
+       "within_7_days": 0.568,
+       "within_14_days": 0.73,
+       "middle_signed": 1.0
+      }
+     },
+     "regression_on_rain": {
+      "had_long_spill": 46,
+      "both": 44,
+      "said_none": 2,
+      "said_one_that_did_not_come": 9,
+      "start": {
+       "middle_error_days": 11.5,
+       "within_7_days": 0.455,
+       "within_14_days": 0.568,
+       "middle_signed": -2.0
+      },
+      "stop": {
+       "middle_error_days": 11.0,
+       "within_7_days": 0.386,
+       "within_14_days": 0.636,
+       "middle_signed": 1.0
+      }
+     },
+     "same_days_in_either_winter": {
+      "had_long_spill": 46,
+      "both": 46,
+      "said_none": 0,
+      "said_one_that_did_not_come": 13,
+      "start": {
+       "middle_error_days": 26.0,
+       "within_7_days": 0.087,
+       "within_14_days": 0.304,
+       "middle_signed": -17.5
+      },
+      "stop": {
+       "middle_error_days": 26.5,
+       "within_7_days": 0.152,
+       "within_14_days": 0.283,
+       "middle_signed": 26.0
+      }
+     }
+    }
+   },
+   "other_squares": {
+    "overflows": 70,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 30.1,
+      "caught": 0.785,
+      "right_when_said": 0.714,
+      "overlap": 0.597,
+      "days_wrong_90pct": [
+       25.3,
+       35.6
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 40.086,
+      "caught": 0.664,
+      "right_when_said": 0.643,
+      "overlap": 0.485,
+      "days_wrong_90pct": [
+       33.2,
+       47.5
+      ],
+      "more_than_ours_90pct": [
+       2.4,
+       17.8
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 49.6,
+      "caught": 0.483,
+      "right_when_said": 0.576,
+      "overlap": 0.356,
+      "days_wrong_90pct": [
+       43.7,
+       55.7
+      ],
+      "more_than_ours_90pct": [
+       12.1,
+       26.9
+      ]
+     },
+     "never": {
+      "days_wrong": 56.814,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       48.5,
+       64.6
+      ],
+      "more_than_ours_90pct": [
+       16.4,
+       36.1
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 31.014,
+      "caught": 0.706,
+      "right_when_said": 0.737,
+      "overlap": 0.564,
+      "days_wrong_90pct": [
+       26.3,
+       36.3
+      ],
+      "more_than_ours_90pct": [
+       -3.3,
+       5.2
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 29.9,
+      "caught": 0.725,
+      "right_when_said": 0.742,
+      "overlap": 0.58,
+      "days_wrong_90pct": [
+       24.9,
+       35.0
+      ],
+      "more_than_ours_90pct": [
+       -6.7,
+       5.7
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 32.643,
+      "caught": 0.821,
+      "right_when_said": 0.675,
+      "overlap": 0.588,
+      "days_wrong_90pct": [
+       27.1,
+       38.7
+      ],
+      "more_than_ours_90pct": [
+       -2.1,
+       7.2
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 75.729,
+      "caught": 0.75,
+      "right_when_said": 0.409,
+      "overlap": 0.36,
+      "days_wrong_90pct": [
+       70.4,
+       81.1
+      ],
+      "more_than_ours_90pct": [
+       39.8,
+       51.7
+      ]
+     }
+    },
+    "dates": {
+     "average_level_and_rain": {
+      "had_long_spill": 56,
+      "both": 50,
+      "said_none": 6,
+      "said_one_that_did_not_come": 5,
+      "start": {
+       "middle_error_days": 17.5,
+       "within_7_days": 0.26,
+       "within_14_days": 0.44,
+       "middle_signed": 4.5
+      },
+      "stop": {
+       "middle_error_days": 5.0,
+       "within_7_days": 0.58,
+       "within_14_days": 0.78,
+       "middle_signed": 1.0
+      }
+     },
+     "nearest_level_and_rain": {
+      "had_long_spill": 56,
+      "both": 52,
+      "said_none": 4,
+      "said_one_that_did_not_come": 4,
+      "start": {
+       "middle_error_days": 9.5,
+       "within_7_days": 0.442,
+       "within_14_days": 0.596,
+       "middle_signed": -0.5
+      },
+      "stop": {
+       "middle_error_days": 6.0,
+       "within_7_days": 0.577,
+       "within_14_days": 0.712,
+       "middle_signed": 0.5
+      }
+     },
+     "regression_on_rain": {
+      "had_long_spill": 56,
+      "both": 53,
+      "said_none": 3,
+      "said_one_that_did_not_come": 5,
+      "start": {
+       "middle_error_days": 12.0,
+       "within_7_days": 0.415,
+       "within_14_days": 0.528,
+       "middle_signed": -1.0
+      },
+      "stop": {
+       "middle_error_days": 10.0,
+       "within_7_days": 0.396,
+       "within_14_days": 0.717,
+       "middle_signed": 8.0
+      }
+     },
+     "same_days_in_either_winter": {
+      "had_long_spill": 56,
+      "both": 56,
+      "said_none": 0,
+      "said_one_that_did_not_come": 14,
+      "start": {
+       "middle_error_days": 24.0,
+       "within_7_days": 0.089,
+       "within_14_days": 0.304,
+       "middle_signed": -11.5
+      },
+      "stop": {
+       "middle_error_days": 34.5,
+       "within_7_days": 0.089,
+       "within_14_days": 0.179,
+       "middle_signed": 34.5
+      }
+     }
+    }
+   }
+  },
+  "steady_before_the_winter": {
+   "steady_held_out": {
+    "overflows": 7,
+    "squares": 6,
+    "days_spilling": 81.571,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 53.286,
+      "caught": 0.814,
+      "right_when_said": 0.635,
+      "overlap": 0.555,
+      "days_wrong_90pct": [
+       32.5,
+       81.0
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 63.0,
+      "caught": 0.665,
+      "right_when_said": 0.603,
+      "overlap": 0.463,
+      "days_wrong_90pct": [
+       51.3,
+       75.1
+      ],
+      "more_than_ours_90pct": [
+       -19.1,
+       33.6
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 54.286,
+      "caught": 0.769,
+      "right_when_said": 0.639,
+      "overlap": 0.536,
+      "days_wrong_90pct": [
+       41.1,
+       65.2
+      ],
+      "more_than_ours_90pct": [
+       -29.2,
+       22.6
+      ]
+     },
+     "never": {
+      "days_wrong": 81.571,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       54.3,
+       102.7
+      ],
+      "more_than_ours_90pct": [
+       -19.3,
+       63.4
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 58.571,
+      "caught": 0.658,
+      "right_when_said": 0.636,
+      "overlap": 0.478,
+      "days_wrong_90pct": [
+       39.6,
+       84.0
+      ],
+      "more_than_ours_90pct": [
+       -2.0,
+       12.0
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 53.143,
+      "caught": 0.795,
+      "right_when_said": 0.64,
+      "overlap": 0.55,
+      "days_wrong_90pct": [
+       32.2,
+       80.9
+      ],
+      "more_than_ours_90pct": [
+       -0.3,
+       0.0
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 56.714,
+      "caught": 0.699,
+      "right_when_said": 0.639,
+      "overlap": 0.501,
+      "days_wrong_90pct": [
+       38.3,
+       74.7
+      ],
+      "more_than_ours_90pct": [
+       -16.0,
+       18.1
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 74.143,
+      "caught": 0.877,
+      "right_when_said": 0.527,
+      "overlap": 0.491,
+      "days_wrong_90pct": [
+       58.2,
+       91.7
+      ],
+      "more_than_ours_90pct": [
+       0.5,
+       36.4
+      ]
+     }
+    },
+    "dates": {
+     "had_long_spill": 7,
+     "both": 7,
+     "said_none": 0,
+     "said_one_that_did_not_come": 0,
+     "start": {
+      "middle_error_days": 16.0,
+      "within_7_days": 0.286,
+      "within_14_days": 0.429,
+      "middle_signed": 0.0
+     },
+     "stop": {
+      "middle_error_days": 13.0,
+      "within_7_days": 0.286,
+      "within_14_days": 0.714,
+      "middle_signed": 8.0
+     }
+    }
+   },
+   "not_steady_held_out": {
+    "overflows": 52,
+    "squares": 21,
+    "days_spilling": 45.192,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 26.25,
+      "caught": 0.733,
+      "right_when_said": 0.7,
+      "overlap": 0.558,
+      "days_wrong_90pct": [
+       23.2,
+       30.1
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 38.115,
+      "caught": 0.497,
+      "right_when_said": 0.593,
+      "overlap": 0.371,
+      "days_wrong_90pct": [
+       31.1,
+       43.7
+      ],
+      "more_than_ours_90pct": [
+       3.2,
+       19.0
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 41.269,
+      "caught": 0.375,
+      "right_when_said": 0.565,
+      "overlap": 0.291,
+      "days_wrong_90pct": [
+       32.7,
+       48.3
+      ],
+      "more_than_ours_90pct": [
+       5.6,
+       23.0
+      ]
+     },
+     "never": {
+      "days_wrong": 45.192,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       31.2,
+       57.8
+      ],
+      "more_than_ours_90pct": [
+       4.4,
+       32.3
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 27.462,
+      "caught": 0.627,
+      "right_when_said": 0.728,
+      "overlap": 0.508,
+      "days_wrong_90pct": [
+       23.7,
+       31.5
+      ],
+      "more_than_ours_90pct": [
+       -2.3,
+       4.3
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 29.404,
+      "caught": 0.638,
+      "right_when_said": 0.688,
+      "overlap": 0.495,
+      "days_wrong_90pct": [
+       24.7,
+       35.8
+      ],
+      "more_than_ours_90pct": [
+       0.1,
+       7.0
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 33.615,
+      "caught": 0.784,
+      "right_when_said": 0.598,
+      "overlap": 0.513,
+      "days_wrong_90pct": [
+       28.1,
+       40.3
+      ],
+      "more_than_ours_90pct": [
+       2.7,
+       13.1
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 65.231,
+      "caught": 0.706,
+      "right_when_said": 0.381,
+      "overlap": 0.328,
+      "days_wrong_90pct": [
+       59.3,
+       71.3
+      ],
+      "more_than_ours_90pct": [
+       32.0,
+       45.8
+      ]
+     }
+    },
+    "dates": {
+     "had_long_spill": 39,
+     "both": 34,
+     "said_none": 5,
+     "said_one_that_did_not_come": 7,
+     "start": {
+      "middle_error_days": 7.5,
+      "within_7_days": 0.5,
+      "within_14_days": 0.647,
+      "middle_signed": 3.0
+     },
+     "stop": {
+      "middle_error_days": 5.5,
+      "within_7_days": 0.559,
+      "within_14_days": 0.765,
+      "middle_signed": 0.5
+     }
+    }
+   },
+   "steady_other_squares": {
+    "overflows": 2,
+    "squares": 2,
+    "days_spilling": 18.5,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 88.0,
+      "caught": 0.027,
+      "right_when_said": 0.007,
+      "overlap": 0.006,
+      "days_wrong_90pct": [
+       36.0,
+       140.0
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 30.0,
+      "caught": 1.0,
+      "right_when_said": 0.381,
+      "overlap": 0.381,
+      "days_wrong_90pct": [
+       16.0,
+       44.0
+      ],
+      "more_than_ours_90pct": [
+       -96.0,
+       -20.0
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 44.5,
+      "caught": 0.189,
+      "right_when_said": 0.106,
+      "overlap": 0.073,
+      "days_wrong_90pct": [
+       29.0,
+       60.0
+      ],
+      "more_than_ours_90pct": [
+       -111.0,
+       24.0
+      ]
+     },
+     "never": {
+      "days_wrong": 18.5,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       1.0,
+       36.0
+      ],
+      "more_than_ours_90pct": [
+       -139.0,
+       0.0
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 41.0,
+      "caught": 0.649,
+      "right_when_said": 0.258,
+      "overlap": 0.226,
+      "days_wrong_90pct": [
+       13.0,
+       69.0
+      ],
+      "more_than_ours_90pct": [
+       -71.0,
+       -23.0
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 35.5,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       35.0,
+       36.0
+      ],
+      "more_than_ours_90pct": [
+       -105.0,
+       0.0
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 27.0,
+      "caught": 0.973,
+      "right_when_said": 0.404,
+      "overlap": 0.4,
+      "days_wrong_90pct": [
+       1.0,
+       53.0
+      ],
+      "more_than_ours_90pct": [
+       -87.0,
+       -35.0
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 101.0,
+      "caught": 0.595,
+      "right_when_said": 0.105,
+      "overlap": 0.098,
+      "days_wrong_90pct": [
+       77.0,
+       125.0
+      ],
+      "more_than_ours_90pct": [
+       -15.0,
+       41.0
+      ]
+     }
+    },
+    "dates": {
+     "had_long_spill": 1,
+     "both": 0,
+     "said_none": 1,
+     "said_one_that_did_not_come": 1,
+     "start": null,
+     "stop": null
+    }
+   },
+   "not_steady_other_squares": {
+    "overflows": 68,
+    "squares": 43,
+    "days_spilling": 57.941,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 28.397,
+      "caught": 0.792,
+      "right_when_said": 0.737,
+      "overlap": 0.618,
+      "days_wrong_90pct": [
+       23.8,
+       33.2
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 40.382,
+      "caught": 0.66,
+      "right_when_said": 0.649,
+      "overlap": 0.487,
+      "days_wrong_90pct": [
+       33.1,
+       48.0
+      ],
+      "more_than_ours_90pct": [
+       4.2,
+       19.6
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 49.75,
+      "caught": 0.486,
+      "right_when_said": 0.585,
+      "overlap": 0.361,
+      "days_wrong_90pct": [
+       43.6,
+       56.1
+      ],
+      "more_than_ours_90pct": [
+       14.3,
+       28.6
+      ]
+     },
+     "never": {
+      "days_wrong": 57.941,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       49.8,
+       66.1
+      ],
+      "more_than_ours_90pct": [
+       19.9,
+       39.1
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 30.721,
+      "caught": 0.707,
+      "right_when_said": 0.749,
+      "overlap": 0.571,
+      "days_wrong_90pct": [
+       25.9,
+       35.9
+      ],
+      "more_than_ours_90pct": [
+       -1.7,
+       6.5
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 29.735,
+      "caught": 0.732,
+      "right_when_said": 0.749,
+      "overlap": 0.588,
+      "days_wrong_90pct": [
+       24.7,
+       35.1
+      ],
+      "more_than_ours_90pct": [
+       -4.9,
+       7.0
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 32.809,
+      "caught": 0.82,
+      "right_when_said": 0.68,
+      "overlap": 0.591,
+      "days_wrong_90pct": [
+       27.1,
+       39.0
+      ],
+      "more_than_ours_90pct": [
+       0.5,
+       8.8
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 74.985,
+      "caught": 0.751,
+      "right_when_said": 0.418,
+      "overlap": 0.367,
+      "days_wrong_90pct": [
+       69.6,
+       80.5
+      ],
+      "more_than_ours_90pct": [
+       40.6,
+       52.8
+      ]
+     }
+    },
+    "dates": {
+     "had_long_spill": 55,
+     "both": 50,
+     "said_none": 5,
+     "said_one_that_did_not_come": 5,
+     "start": {
+      "middle_error_days": 9.5,
+      "within_7_days": 0.48,
+      "within_14_days": 0.68,
+      "middle_signed": 0.0
+     },
+     "stop": {
+      "middle_error_days": 8.0,
+      "within_7_days": 0.48,
+      "within_14_days": 0.7,
+      "middle_signed": 2.5
+     }
+    }
+   },
+   "steady_both": {
+    "overflows": 9,
+    "squares": 8,
+    "days_spilling": 67.556,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 61.0,
+      "caught": 0.766,
+      "right_when_said": 0.534,
+      "overlap": 0.459,
+      "days_wrong_90pct": [
+       38.4,
+       90.0
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 55.667,
+      "caught": 0.686,
+      "right_when_said": 0.574,
+      "overlap": 0.454,
+      "days_wrong_90pct": [
+       42.5,
+       67.5
+      ],
+      "more_than_ours_90pct": [
+       -37.0,
+       21.4
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 52.111,
+      "caught": 0.734,
+      "right_when_said": 0.592,
+      "overlap": 0.487,
+      "days_wrong_90pct": [
+       40.4,
+       61.8
+      ],
+      "more_than_ours_90pct": [
+       -40.8,
+       16.0
+      ]
+     },
+     "never": {
+      "days_wrong": 67.556,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       41.0,
+       89.9
+      ],
+      "more_than_ours_90pct": [
+       -43.8,
+       46.9
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 54.667,
+      "caught": 0.658,
+      "right_when_said": 0.585,
+      "overlap": 0.448,
+      "days_wrong_90pct": [
+       38.3,
+       75.4
+      ],
+      "more_than_ours_90pct": [
+       -22.3,
+       6.8
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 49.222,
+      "caught": 0.747,
+      "right_when_said": 0.611,
+      "overlap": 0.506,
+      "days_wrong_90pct": [
+       32.3,
+       71.4
+      ],
+      "more_than_ours_90pct": [
+       -35.1,
+       0.0
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 50.111,
+      "caught": 0.715,
+      "right_when_said": 0.61,
+      "overlap": 0.491,
+      "days_wrong_90pct": [
+       32.2,
+       67.0
+      ],
+      "more_than_ours_90pct": [
+       -35.8,
+       8.3
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 80.111,
+      "caught": 0.86,
+      "right_when_said": 0.451,
+      "overlap": 0.42,
+      "days_wrong_90pct": [
+       64.7,
+       98.0
+      ],
+      "more_than_ours_90pct": [
+       1.5,
+       32.9
+      ]
+     }
+    },
+    "dates": {
+     "had_long_spill": 8,
+     "both": 7,
+     "said_none": 1,
+     "said_one_that_did_not_come": 1,
+     "start": {
+      "middle_error_days": 16.0,
+      "within_7_days": 0.286,
+      "within_14_days": 0.429,
+      "middle_signed": 0.0
+     },
+     "stop": {
+      "middle_error_days": 13.0,
+      "within_7_days": 0.286,
+      "within_14_days": 0.714,
+      "middle_signed": 8.0
+     }
+    }
+   },
+   "not_steady_both": {
+    "overflows": 120,
+    "squares": 64,
+    "days_spilling": 52.417,
+    "methods": {
+     "level_and_rain": {
+      "days_wrong": 27.467,
+      "caught": 0.77,
+      "right_when_said": 0.724,
+      "overlap": 0.595,
+      "days_wrong_90pct": [
+       24.6,
+       30.6
+      ],
+      "more_than_ours_90pct": [
+       0.0,
+       0.0
+      ]
+     },
+     "recent_rain": {
+      "days_wrong": 39.4,
+      "caught": 0.599,
+      "right_when_said": 0.631,
+      "overlap": 0.444,
+      "days_wrong_90pct": [
+       34.5,
+       44.3
+      ],
+      "more_than_ours_90pct": [
+       6.5,
+       17.2
+      ]
+     },
+     "last_winter": {
+      "days_wrong": 46.075,
+      "caught": 0.444,
+      "right_when_said": 0.579,
+      "overlap": 0.336,
+      "days_wrong_90pct": [
+       41.2,
+       50.8
+      ],
+      "more_than_ours_90pct": [
+       13.2,
+       23.7
+      ]
+     },
+     "never": {
+      "days_wrong": 52.417,
+      "caught": 0.0,
+      "right_when_said": 0.0,
+      "overlap": 0.0,
+      "days_wrong_90pct": [
+       44.9,
+       59.3
+      ],
+      "more_than_ours_90pct": [
+       16.9,
+       32.6
+      ]
+     },
+     "average_level_and_rain": {
+      "days_wrong": 29.308,
+      "caught": 0.677,
+      "right_when_said": 0.741,
+      "overlap": 0.548,
+      "days_wrong_90pct": [
+       26.1,
+       32.9
+      ],
+      "more_than_ours_90pct": [
+       -0.9,
+       4.5
+      ]
+     },
+     "nearest_level_and_rain": {
+      "days_wrong": 29.592,
+      "caught": 0.697,
+      "right_when_said": 0.727,
+      "overlap": 0.553,
+      "days_wrong_90pct": [
+       25.9,
+       33.5
+      ],
+      "more_than_ours_90pct": [
+       -1.4,
+       5.6
+      ]
+     },
+     "regression_on_rain": {
+      "days_wrong": 33.158,
+      "caught": 0.806,
+      "right_when_said": 0.648,
+      "overlap": 0.56,
+      "days_wrong_90pct": [
+       29.1,
+       37.5
+      ],
+      "more_than_ours_90pct": [
+       2.5,
+       9.1
+      ]
+     },
+     "same_days_in_either_winter": {
+      "days_wrong": 70.758,
+      "caught": 0.734,
+      "right_when_said": 0.404,
+      "overlap": 0.352,
+      "days_wrong_90pct": [
+       66.8,
+       75.3
+      ],
+      "more_than_ours_90pct": [
+       38.9,
+       48.2
+      ]
+     }
+    },
+    "dates": {
+     "had_long_spill": 94,
+     "both": 84,
+     "said_none": 10,
+     "said_one_that_did_not_come": 12,
+     "start": {
+      "middle_error_days": 8.5,
+      "within_7_days": 0.488,
+      "within_14_days": 0.667,
+      "middle_signed": 0.0
+     },
+     "stop": {
+      "middle_error_days": 7.0,
+      "within_7_days": 0.512,
+      "within_14_days": 0.726,
+      "middle_signed": 1.5
+     }
+    }
+   }
+  }
+ },
+ "borehole_given": {
+  "groundwater_or_mixed": 115,
+  "given": 15,
+  "loose_link": 19,
+  "given_groundwater": 9,
+  "fitted_start_level": {
+   "with_a_recorded_start": 14,
+   "outside_the_recorded_range": 9
+  },
+  "not_given_because": {
+   "other borehole": 72,
+   "few spills": 14,
+   "level moves": 10,
+   "nothing left": 4
+  },
+  "each_limit_alone": {
+   "same_borehole_in_all_fits": 25,
+   "same_borehole_and_start_within_half_a_metre": 15,
+   "five_more_days_in_a_hundred_right_than_never": 96,
+   "two_long_spills": 101
+  },
+  "another_borehole_without": {
+   "January to April 2024": 46,
+   "winter 2024 to 2025": 48,
+   "winter 2025 to 2026": 49
+  },
+  "no_long_spill_without": {
+   "January to April 2024": 15,
+   "winter 2024 to 2025": 0,
+   "winter 2025 to 2026": 2
+  }
+ },
+ "company_view": {
+  "companies": [
+   "Southern Water",
+   "Thames Water",
+   "Wessex Water"
+  ],
+  "company_says_groundwater": {
+   "groundwater": 36,
+   "mixed": 17,
+   "not clear": 30,
+   "rain": 320,
+   "hardly spills": 1,
+   "no working record": 0,
+   "all": 404
+  },
+  "company_says_groundwater_and_it_had_a_long_spill": {
+   "groundwater": 36,
+   "mixed": 17,
+   "not clear": 29,
+   "rain": 215,
+   "hardly spills": 0,
+   "no working record": 0,
+   "all": 297
+  },
+  "company_says_another_reason": {
+   "groundwater": 9,
+   "mixed": 5,
+   "not clear": 42,
+   "rain": 1218,
+   "hardly spills": 783,
+   "no working record": 12,
+   "all": 2069
+  },
+  "company_says_another_reason_and_it_had_a_long_spill": {
+   "groundwater": 9,
+   "mixed": 5,
+   "not clear": 13,
+   "rain": 189,
+   "hardly spills": 0,
+   "no working record": 0,
+   "all": 216
+  },
+  "rules": {
+   "ours": {
+    "called_groundwater": 67,
+    "company_agrees": 0.791,
+    "of_the_company_s_found": 0.132
+   },
+   "longest_spill_14_days": {
+    "called_groundwater": 513,
+    "company_agrees": 0.579,
+    "of_the_company_s_found": 0.737
+   },
+   "longest_spill_30_days": {
+    "called_groundwater": 285,
+    "company_agrees": 0.649,
+    "of_the_company_s_found": 0.459
+   },
+   "longest_spill_60_days": {
+    "called_groundwater": 68,
+    "company_agrees": 0.765,
+    "of_the_company_s_found": 0.129
+   }
+  },
+  "company_says_groundwater_among_all": 0.24,
+  "plans": {
+   "Southern Water": {
+    "groundwater": 1,
+    "mixed": 0,
+    "not clear": 0,
+    "rain": 5,
+    "hardly spills": 0,
+    "no working record": 0,
+    "all": 6,
+    "with_a_long_spill": 5
+   },
+   "Thames Water": {
+    "groundwater": 11,
+    "mixed": 4,
+    "not clear": 8,
+    "rain": 30,
+    "hardly spills": 1,
+    "no working record": 0,
+    "all": 54,
+    "with_a_long_spill": 45
+   }
+  }
+ }
+}
